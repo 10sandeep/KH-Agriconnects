@@ -135,9 +135,9 @@ const Footer = () => {
               </svg>
 
               <div className="text-gray-300">
-                <a href="tel:+917075002000" className="block hover:text-white">
+                {/* <a href="tel:+917075002000" className="block hover:text-white">
                   +91 7075002000
-                </a>
+                </a> */}
 
                 <a href="tel:+919908691093" className="block hover:text-white">
                   +91 9908691093

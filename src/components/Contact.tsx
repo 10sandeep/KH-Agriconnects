@@ -546,12 +546,12 @@ const Contact: React.FC = () => {
                   </motion.div>
                   <div>
                     <h4 className="font-bold text-gray-800 mb-1 group-hover:text-green-600 transition-colors duration-300">Phone Numbers</h4>
-                    <motion.p 
+                    {/* <motion.p 
                       className="text-gray-600 mb-1 hover:text-green-700 transition-colors duration-300"
                       whileHover={{ x: 5 }}
                     >
                       <a href="tel:+916815222999">+91 7075002000</a>
-                    </motion.p>
+                    </motion.p> */}
                     <motion.p 
                       className="text-gray-600 hover:text-green-700 transition-colors duration-300"
                       whileHover={{ x: 5 }}
